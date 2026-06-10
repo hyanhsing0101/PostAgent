@@ -1,0 +1,11 @@
+node_modules/
+.pnpm-store/
+dist/
+.turbo/
+.vite/
+*.tsbuildinfo
+.DS_Store
+.env
+apps/server/.env
+outputs/
+~$*.pptx
